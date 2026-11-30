@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141416" />
+      <stop offset="50%" stop-color="#17171a" />
+      <stop offset="100%" stop-color="#0e0e10" />
+    </linearGradient>
+
+    <!-- Accent Glow -->
+    <radialGradient id="glowGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c6f135" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#c6f135" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#c6f135" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Avatar Gradient -->
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2a30" />
+      <stop offset="100%" stop-color="#1c1b20" />
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="techGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#26262b" stroke-width="0.75" stroke-opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="500" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Tech Grid -->
+  <rect width="400" height="500" fill="url(#techGrid)" opacity="0.7" />
+
+  <!-- Accent Ambient Glow -->
+  <circle cx="200" cy="200" r="180" fill="url(#glowGrad)" />
+
+  <!-- Subtle Concentric Architectural Rings -->
+  <circle cx="200" cy="190" r="140" fill="none" stroke="#26262b" stroke-width="1" stroke-dasharray="4 6" />
+  <circle cx="200" cy="190" r="110" fill="none" stroke="#353436" stroke-width="1" opacity="0.6" />
+  <circle cx="200" cy="190" r="80" fill="none" stroke="#c6f135" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="3 3" />
+
+  <!-- Stylized Modern Silhouette -->
+  <!-- Head -->
+  <circle cx="200" cy="165" r="54" fill="url(#avatarGrad)" stroke="#353436" stroke-width="1.5" />
+  <!-- Hair / Head Accent Arc -->
+  <path d="M 160 155 Q 200 120 240 155" fill="none" stroke="#c6f135" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Torso / Shoulders -->
+  <path d="M 105 320 C 105 240, 150 230, 200 230 C 250 230, 295 240, 295 320 L 295 350 L 105 350 Z" 
+        fill="url(#avatarGrad)" stroke="#353436" stroke-width="1.5" />
+
+  <!-- Technical Corner Marks -->
+  <path d="M 20 35 L 20 20 L 35 20" fill="none" stroke="#c6f135" stroke-width="1.5" />
+  <path d="M 380 35 L 380 20 L 365 20" fill="none" stroke="#c6f135" stroke-width="1.5" />
+  <path d="M 20 465 L 20 480 L 35 480" fill="none" stroke="#c6f135" stroke-width="1.5" />
+  <path d="M 380 465 L 380 480 L 365 480" fill="none" stroke="#c6f135" stroke-width="1.5" />
+
+  <!-- Monospace Placeholder Badge & Label -->
+  <g transform="translate(200, 395)">
+    <!-- Badge Background -->
+    <rect x="-105" y="-16" width="210" height="32" rx="4" fill="#17171a" stroke="#353436" stroke-width="1" />
+    <circle cx="-85" cy="0" r="4" fill="#c6f135" />
+    <text x="-70" y="4" fill="#edebe6" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.08em">FOTO PROFIL</text>
+    <text x="48" y="4" fill="#c6f135" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="500">[IMG]</text>
+  </g>
+
+  <!-- Instructional Subtext -->
+  <text x="200" y="442" text-anchor="middle" fill="#9a9892" font-family="'Inter', sans-serif" font-size="11" letter-spacing="0.02em">
+    Ganti dengan foto profil Anda
+  </text>
+  <text x="200" y="460" text-anchor="middle" fill="#646369" font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="0.05em">
+    RECOMMENDED: 4:5 RATIO (JPG / PNG)
+  </text>
+</svg>
