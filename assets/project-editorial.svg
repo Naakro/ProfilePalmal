@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17171a"/>
+      <stop offset="100%" stop-color="#0e0e0f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Browser Container -->
+  <rect width="700" height="440" rx="6" fill="url(#bgGrad3)" stroke="#26262b" stroke-width="1.5"/>
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="700" height="38" rx="6" fill="#131314"/>
+  <rect x="0" y="32" width="700" height="6" fill="#131314"/>
+  <line x1="0" y1="38" x2="700" y2="38" stroke="#26262b" stroke-width="1"/>
+  
+  <!-- Window Controls -->
+  <circle cx="24" cy="19" r="4.5" fill="#ff5f56"/>
+  <circle cx="40" cy="19" r="4.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="19" r="4.5" fill="#27c93f"/>
+
+  <!-- URL Bar Mock -->
+  <rect x="80" y="10" width="340" height="18" rx="3" fill="#1c1b1c" stroke="#26262b" stroke-width="1"/>
+  <text x="96" y="23" fill="#9a9892" font-family="'JetBrains Mono', monospace" font-size="10">https://chronicle.design/essays/issue-04</text>
+  <rect x="625" y="12" width="55" height="14" rx="2" fill="#c6f135" fill-opacity="0.15" stroke="#c6f135" stroke-width="0.8"/>
+  <text x="636" y="22" fill="#c6f135" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold">READ</text>
+
+  <!-- Editorial layout inside -->
+  <rect x="40" y="58" width="620" height="362" rx="4" fill="#131314" stroke="#26262b" stroke-width="1"/>
+  
+  <!-- Masthead -->
+  <text x="65" y="90" fill="#c6f135" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" letter-spacing="2">[ISSUE 04 // EDITORIAL PERSPECTIVES]</text>
+  <line x1="65" y1="102" x2="635" y2="102" stroke="#26262b" stroke-width="1"/>
+  
+  <!-- Article Header -->
+  <text x="65" y="136" fill="#edebe6" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="600">The Geometry of Clean Architecture</text>
+  <text x="65" y="156" fill="#9a9892" font-family="'Inter', sans-serif" font-size="11">Published on October 14, 2026 • 8 min read • Written by Frontend Guild</text>
+  
+  <!-- Two Column Editorial Layout -->
+  <!-- Left column: Article text -->
+  <text x="65" y="185" fill="#edebe6" font-family="'Inter', sans-serif" font-size="11" font-weight="500">I. The Foundation of Restraint</text>
+  <rect x="65" y="196" width="300" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.8"/>
+  <rect x="65" y="208" width="280" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.5"/>
+  <rect x="65" y="220" width="295" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.5"/>
+  <rect x="65" y="232" width="260" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.5"/>
+
+  <text x="65" y="260" fill="#edebe6" font-family="'Inter', sans-serif" font-size="11" font-weight="500">II. Tighter CSS &amp; DOM Pruning</text>
+  <rect x="65" y="271" width="300" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.8"/>
+  <rect x="65" y="283" width="270" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.5"/>
+  <rect x="65" y="295" width="290" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.5"/>
+  <rect x="65" y="307" width="240" height="6" rx="1.5" fill="#9a9892" fill-opacity="0.5"/>
+
+  <rect x="65" y="330" width="300" height="60" rx="3" fill="#1c1b1c" stroke="#26262b" stroke-width="1"/>
+  <line x1="65" y1="330" x2="65" y2="390" stroke="#c6f135" stroke-width="3"/>
+  <text x="80" y="352" fill="#edebe6" font-family="'Inter', sans-serif" font-size="10" font-style="italic">"Simplicity is prerequisite for reliability."</text>
+  <text x="80" y="372" fill="#c6f135" font-family="'JetBrains Mono', monospace" font-size="9">— Edsger W. Dijkstra</text>
+
+  <!-- Right column: Typographic Specimen & Stats Box -->
+  <rect x="390" y="175" width="245" height="135" rx="3" fill="#1c1b1c" stroke="#26262b" stroke-width="1"/>
+  <rect x="390" y="175" width="245" height="24" fill="#201f20"/>
+  <text x="402" y="191" fill="#c6f135" font-family="'JetBrains Mono', monospace" font-size="9">[SPECS // METRICS]</text>
+  <text x="402" y="222" fill="#edebe6" font-family="'JetBrains Mono', monospace" font-size="11">Core Web Vitals</text>
+  <text x="590" y="222" fill="#c6f135" font-family="'JetBrains Mono', monospace" font-size="11">100</text>
+  <line x1="402" y1="234" x2="620" y2="234" stroke="#26262b" stroke-width="1"/>
+  <text x="402" y="254" fill="#9a9892" font-family="'JetBrains Mono', monospace" font-size="10">Cumulative Layout Shift</text>
+  <text x="590" y="254" fill="#edebe6" font-family="'JetBrains Mono', monospace" font-size="10">0.00</text>
+  <line x1="402" y1="266" x2="620" y2="266" stroke="#26262b" stroke-width="1"/>
+  <text x="402" y="286" fill="#9a9892" font-family="'JetBrains Mono', monospace" font-size="10">Largest Contentful Paint</text>
+  <text x="590" y="286" fill="#edebe6" font-family="'JetBrains Mono', monospace" font-size="10">0.6s</text>
+
+  <rect x="390" y="330" width="245" height="60" rx="3" fill="#1c1b1c" stroke="#26262b" stroke-width="1"/>
+  <text x="405" y="355" fill="#edebe6" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="600">Aa Bb Gg 123</text>
+  <text x="405" y="375" fill="#9a9892" font-family="'JetBrains Mono', monospace" font-size="9">Space Grotesk &amp; Inter Variable Fonts</text>
+</svg>
